@@ -2994,7 +2994,8 @@ Not periodically build
 
 ## [set-pr-status](https://cmssdt.cern.ch/jenkins/job/set-pr-status)
 
-**Description:** None
+**Description:** Run this if we have to explicitly set github checks status for a Pull request e.g. is a PR requests GPU tests and there are problems<br/>
+with GPU nodes then use this job to explicitly mark the commit status for the PR so that PR results do not hang forever
 
 **Project is `enabled`.**
 
