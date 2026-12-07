@@ -5073,7 +5073,7 @@ Performs regular disk cleanup and monitoring on the cmssdt server to prevent spa
 
 **Periodic builds:**
 ```bash
-H 0 * * *
+H 9,21  * * *
 ```
 
 ---
