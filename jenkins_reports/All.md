@@ -10550,8 +10550,10 @@ H 22 * * *
 **Upstream projects:**
 
 **Downstream projects:**
+* [update-pr-status](#update-pr-status):
 
 **Sub-projects:**
+* [update-pr-status](#update-pr-status):
 
 **Triggers from:** []
 
@@ -11299,6 +11301,7 @@ H */6 * * *
 **Project is `enabled`.**
 
 **Upstream projects:**
+* [set-pr-status](#set-pr-status):
 
 **Downstream projects:**
 

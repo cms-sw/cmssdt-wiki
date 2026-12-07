@@ -3001,8 +3001,10 @@ Not periodically build
 **Upstream projects:**
 
 **Downstream projects:**
+* [update-pr-status](#update-pr-status):
 
 **Sub-projects:**
+* [update-pr-status](#update-pr-status):
 
 **Triggers from:** []
 
@@ -3418,6 +3420,7 @@ H 10,22 * * *
 **Project is `enabled`.**
 
 **Upstream projects:**
+* [set-pr-status](#set-pr-status):
 
 **Downstream projects:**
 
