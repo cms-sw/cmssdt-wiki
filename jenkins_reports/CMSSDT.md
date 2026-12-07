@@ -2992,6 +2992,28 @@ Not periodically build
 
 ---
 
+## [set-pr-status](https://cmssdt.cern.ch/jenkins/job/set-pr-status)
+
+**Description:** None
+
+**Project is `enabled`.**
+
+**Upstream projects:**
+
+**Downstream projects:**
+
+**Sub-projects:**
+
+**Triggers from:** []
+
+
+**Periodic builds:**
+```bash
+Not periodically build
+```
+
+---
+
 ## [set-shifter](https://cmssdt.cern.ch/jenkins/job/set-shifter)
 
 **Description:** Run this job at the start of your shift to receive MM pings from failed builds/tests
