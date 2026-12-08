@@ -3405,28 +3405,6 @@ H 22 * * *
 
 ---
 
-## [send-test-log-scans](https://cmssdt.cern.ch/jenkins/job/send-test-log-scans)
-
-**Description:** Sends the test-log scan files from /data/sdt/chatbot-outbox to the chatbot VM (cmschatbot-01.cern.ch) and deletes them once the VM has confirmed them.
-
-**Project is `disabled`.**
-
-**Upstream projects:**
-
-**Downstream projects:**
-
-**Sub-projects:**
-
-**Triggers from:** []
-
-
-**Periodic builds:**
-```bash
-* * * * *
-```
-
----
-
 ## [test-os](https://cmssdt.cern.ch/jenkins/job/test-os)
 
 **Description:** <b>For now disabled this job. It was setup to test various OS (almalinux, rocky, ubi, rhel, centos stream etc.).<br/>

@@ -2992,6 +2992,28 @@ Not periodically build
 
 ---
 
+## [send-test-log-scans](https://cmssdt.cern.ch/jenkins/job/send-test-log-scans)
+
+**Description:** Sends the test-log scan files from /data/sdt/chatbot-outbox to the chatbot VM (cmschatbot-01.cern.ch) and deletes them once the VM has confirmed them.
+
+**Project is `enabled`.**
+
+**Upstream projects:**
+
+**Downstream projects:**
+
+**Sub-projects:**
+
+**Triggers from:** []
+
+
+**Periodic builds:**
+```bash
+* * * * *
+```
+
+---
+
 ## [set-pr-status](https://cmssdt.cern.ch/jenkins/job/set-pr-status)
 
 **Description:** Run this if we have to explicitly set github checks status for a Pull request e.g. is a PR requests GPU tests and there are problems<br/>

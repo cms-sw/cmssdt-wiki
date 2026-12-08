@@ -10523,7 +10523,7 @@ H 22 * * *
 
 **Description:** Sends the test-log scan files from /data/sdt/chatbot-outbox to the chatbot VM (cmschatbot-01.cern.ch) and deletes them once the VM has confirmed them.
 
-**Project is `disabled`.**
+**Project is `enabled`.**
 
 **Upstream projects:**
 
