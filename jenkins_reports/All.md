@@ -693,6 +693,28 @@ Not periodically build
 
 ---
 
+## [build-using-bits](https://cmssdt.cern.ch/jenkins/job/build-using-bits)
+
+**Description:** None
+
+**Project is `enabled`.**
+
+**Upstream projects:**
+
+**Downstream projects:**
+
+**Sub-projects:**
+
+**Triggers from:** []
+
+
+**Periodic builds:**
+```bash
+Not periodically build
+```
+
+---
+
 ## [build_using_bits](https://cmssdt.cern.ch/jenkins/job/build_using_bits)
 
 **Description:** None
