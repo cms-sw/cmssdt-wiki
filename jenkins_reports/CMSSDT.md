@@ -7149,8 +7149,8 @@ This job re-tries itself on failure. So there is no need to re-try it manually (
 **Sub-projects:**
 * [build-any-ib](#build-any-ib):
 * [cvmfs-ib-cleanup-week](#cvmfs-ib-cleanup-week):
-* [ib-install-cvmfs](#ib-install-cvmfs):
 * [cleanup-cmsrep,cleanup-cvmfs-ci](#cleanup-cmsrep,cleanup-cvmfs-ci):
+* [ib-install-cvmfs](#ib-install-cvmfs):
 
 **Triggers from:** []
 
