@@ -30,6 +30,28 @@ Not periodically build
 
 ---
 
+## [bits-qa](https://cmssdt.cern.ch/jenkins/job/bits-qa)
+
+**Description:** None
+
+**Project is `enabled`.**
+
+**Upstream projects:**
+
+**Downstream projects:**
+
+**Sub-projects:**
+
+**Triggers from:** []
+
+
+**Periodic builds:**
+```bash
+Not periodically build
+```
+
+---
+
 ## [build-using-bits](https://cmssdt.cern.ch/jenkins/job/build-using-bits)
 
 **Description:** None

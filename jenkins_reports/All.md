@@ -357,6 +357,28 @@ Not periodically build
 
 ---
 
+## [bits-qa](https://cmssdt.cern.ch/jenkins/job/bits-qa)
+
+**Description:** None
+
+**Project is `enabled`.**
+
+**Upstream projects:**
+
+**Downstream projects:**
+
+**Sub-projects:**
+
+**Triggers from:** []
+
+
+**Periodic builds:**
+```bash
+Not periodically build
+```
+
+---
+
 ## [build-any-ib](https://cmssdt.cern.ch/jenkins/job/build-any-ib)
 
 **Description:** <h2 style="color:#2c3e50; font-weight:bold;">🧱 Integration Build (IB)</h2>
